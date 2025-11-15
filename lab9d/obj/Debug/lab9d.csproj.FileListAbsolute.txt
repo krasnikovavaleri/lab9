@@ -1,0 +1,11 @@
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\obj\Debug\lab9d.csproj.AssemblyReference.cache
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\obj\Debug\lab9d.Form1.resources
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\obj\Debug\lab9d.Properties.Resources.resources
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\obj\Debug\lab9d.csproj.GenerateResource.cache
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\obj\Debug\lab9d.csproj.CoreCompileInputs.cache
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\bin\Debug\lab9d.exe.config
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\bin\Debug\lab9d.exe
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\bin\Debug\lab9d.pdb
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\obj\Debug\lab9d.exe
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\obj\Debug\lab9d.pdb
+D:\Лєра\Навчання 3 курс\Крос\lab9\lab9d\lab9d\obj\Debug\lab9d.exe.config
